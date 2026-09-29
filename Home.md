@@ -29,12 +29,6 @@ install to your first export in five short steps.
 - [Plugin API reference](https://github.com/devnull03/qrate/wiki/plugins-api-reference): hooks, host functions, and declarations
 - [Islandora plugin](https://github.com/devnull03/qrate/wiki/plugins-islandora): use Islandora vocabularies in qrate
 
-## For contributors
-
-Start with [CONTRIBUTING.md](https://github.com/devnull03/qrate/blob/main/CONTRIBUTING.md). [Setup and releases](https://github.com/devnull03/qrate/wiki/dev-SETUP) covers
-local prerequisites, CI, and the release runbook, and [Embedded Pi agent](https://github.com/devnull03/qrate/wiki/dev-agent-runtime)
-covers the bundled agent. The rest of [`docs/dev`](https://github.com/devnull03/qrate/tree/main/docs/dev) holds design notes and plans.
-
 ---
 
 Generated from [the source documentation](https://github.com/devnull03/qrate/blob/main/docs/index.md). Edit that file to update this page.
