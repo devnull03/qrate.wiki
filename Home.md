@@ -22,6 +22,12 @@ install to your first export in five short steps.
 - [Export and Google Sheets](https://github.com/devnull03/qrate/wiki/export-and-sync): CSV, Excel, JSON-LD, CSL-JSON, ZIP, and Sheets sync
 - [The Agent panel](https://github.com/devnull03/qrate/wiki/agent-panel): how a local AI agent reads a project
 
+## Command line
+
+- [The qrate command](https://github.com/devnull03/qrate/wiki/cli): open projects and read the open project from a terminal
+- [Command reference](https://github.com/devnull03/qrate/wiki/cli-commands): every `qrate` command, its options, and its output
+- [Agents and skills](https://github.com/devnull03/qrate/wiki/cli-agents): let an AI agent read the open project, and the skills that teach it how
+
 ## Plugins
 
 - [Plugins](https://github.com/devnull03/qrate/wiki/plugins): find, install, and manage plugins

@@ -21,6 +21,13 @@
 - [Step 5: Save and export](https://github.com/devnull03/qrate/wiki/getting-started-5-save-and-export)
 - [Getting started](https://github.com/devnull03/qrate/wiki/getting-started)
 
+**Command line**
+
+- [Agents and skills](https://github.com/devnull03/qrate/wiki/cli-agents)
+- [Capability reference](https://github.com/devnull03/qrate/wiki/cli-capabilities)
+- [Command reference](https://github.com/devnull03/qrate/wiki/cli-commands)
+- [The qrate command](https://github.com/devnull03/qrate/wiki/cli)
+
 **Plugins**
 
 - [Plugin API reference](https://github.com/devnull03/qrate/wiki/plugins-api-reference)
